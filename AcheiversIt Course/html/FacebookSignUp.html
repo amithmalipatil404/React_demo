@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Facebook Signup</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f2f5;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
+        padding: 20px;
+      }
+      h1 {
+        color: #1877f2;
+        font-size: 40px;
+        margin-bottom: 20px;
+      }
+      form {
+        background-color: white;
+        padding: 20px 30px;
+        border-radius: 8px;
+        width: 100%;
+        max-width: 400px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+      }
+      form h3 {
+        margin: 0 0 10px;
+      }
+      form p {
+        font-size: 14px;
+        margin: 10px 0 5px;
+      }
+      input,
+      select {
+        margin-bottom: 10px;
+        padding: 10px;
+        font-size: 14px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+      }
+      input[type="radio"] {
+        margin-right: 5px;
+        margin-left: 10px;
+      }
+      button {
+        background-color: #42b72a;
+        color: white;
+        padding: 12px;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        margin-top: 10px;
+      }
+      button:hover {
+        background-color: #36a420;
+      }
+      a {
+        text-align: center;
+        margin-top: 15px;
+        color: #1877f2;
+        text-decoration: none;
+        font-size: 14px;
+      }
+      span {
+        color: #1877f2;
+        cursor: pointer;
+      }
+      form h3,
+      .heading-p {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>facebook</h1>
+    <form>
+      <h3>Create a new account</h3>
+      <p class="heading-p">It's quick and easy</p>
+      <hr />
+      <input type="text" placeholder="First name" />
+      <input type="text" placeholder="Surname" />
+      <p>Date of birth</p>
+      <input type="date" />
+      <select name="" id="">
+        <option value="Jan">Monday</option>
+        <option value="Feb">Tuesday</option>
+        <option value="Mar">Wednesday</option>
+        <option value="Apr">Thursday</option>
+        <option value="May">Friday</option>
+        <option value="June">Saturday</option>
+      </select>
+      <p>Gender</p>
+      <div>
+        <label>
+          <input type="radio" name="gender" value="Female" />
+          Female
+        </label>
+        <label>
+          <input type="radio" value="Male" />
+          Male
+        </label>
+        <label>
+          <input type="radio" value="Custom" />
+          Custom
+        </label>
+      </div>
+      <input type="text" placeholder="Mobile number or email address" />
+      <input type="password" placeholder="New password" />
+      <p>
+        People who use our service may have uploaded your contact information to
+        Facebook. <span>Learn more.</span>
+      </p>
+      <p>
+        By clicking Sign Up, you agree to our
+        <span>Terms, Privacy Policy </span> and <span> Cookies Policy</span>.
+        You may receive SMS notifications from us and can opt out at any time.
+      </p>
+      <button>Sign Up</button>
+      <a href="">Already have an account?</a>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Conditions</title>
+</head>
+<body>
+    <script>
+        let student;
+        student=prompt("Enter Your name");
+        let task;
+        task = prompt("Did you completed tasks? Yes or No");
+        if(task == "Yes"){
+            document.write("Very good keep it up" + " " + student);
+        }else{
+            document.write("Complete it Asap");
+        }
+        let busNo = prompt("Enter bus no. to know travel details");
+        if(busNo == "375D"){
+            document.writeln(busNo + " " +"Bus travel between banshankari and Kengeri");
+        }else if(busNo == "15E"){
+            document.writeln(busNo + " " +"Bus travel between KumarswamyLayout and Majestic")
+        }else if(busNo == "13C"){
+            document.writeln(busNo + " " +"Bus travel between banshankari and Jaynagar")
+        }else{
+            document.writeln(busNo + " " +"Bus travel info not registered")
+        }
+        switch(busNo){
+            case "375D":{
+                document.writeln(busNo + " " +"Bus travel between banshankari and Kengeri");
+                break;
+            }
+            case "15E":{
+                document.writeln(busNo + " " +"Bus travel between KumarswamyLayout and Majestic");
+                break;
+            }
+            case "13C":{
+                document.writeln(busNo + " " +"Bus travel between banshankari and Jaynagar");
+                break;
+            }
+            default :{
+                document.writeln(busNo + " " +"Bus travel info not registered");
+                break;
+            }
+        }
+
+
+
+        //Assignment
+        let Day = prompt("Enter the day you planing to visit");
+        switch(Day){
+            case "monday":{
+                document.writeln(Day + " " +"Cardiologist doctor is available");
+                break;
+            }
+            case "tuesday":{
+                document.writeln(Day + " " +"Allergist Doctor is available");
+                break;
+            }
+            case "wednesday":{
+                document.writeln(Day + " " +"Dermatologist doctor is available");
+                break;
+            }
+            case "thursday":{
+                document.writeln(Day + " " +"Dietician is available");
+                break;
+            }
+            case "friday":{
+                document.writeln(Day + " " +"Neurologist doctor is available");
+                break;
+            }
+            case "saturday":{
+                document.writeln(Day + " " +"BGynecologist doctor is available");
+                break;
+            }
+            default :{
+                document.writeln(Day + " " +"No Doctor is available");
+                break;
+            }
+        }
+    </script>
+</body>
+</html>

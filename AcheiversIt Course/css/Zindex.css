@@ -1,0 +1,27 @@
+.big-circle {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin: 50px auto;
+  background-color: lightgray;
+}
+
+.small-circle {
+  position: absolute;
+  width: 40px;   /* Size of small circles */
+  height: 40px;
+  border-radius: 50%;
+  top: 50%;
+  left: 60%;
+  align-content: center;
+  text-align: center;
+  transform-origin: -15px 0px; /* Distance from center */
+}
+.small-circle:nth-child(1) { transform: rotate(0deg);   z-index: 5; background: yellow; }
+.small-circle:nth-child(2) { transform: rotate(45deg);  z-index: 6; background: blue; }
+.small-circle:nth-child(3) { transform: rotate(90deg);  z-index: 7; background: green; }
+.small-circle:nth-child(4) { transform: rotate(135deg); z-index: 8; background: purple; }
+.small-circle:nth-child(5) { transform: rotate(180deg); z-index: 4; background: pink; }
+.small-circle:nth-child(6) { transform: rotate(225deg); z-index: 3; background: orange; }
+.small-circle:nth-child(7) { transform: rotate(270deg); z-index: 2; background: cyan; }
+.small-circle:nth-child(8) { transform: rotate(315deg); z-index: 1; background: brown; }

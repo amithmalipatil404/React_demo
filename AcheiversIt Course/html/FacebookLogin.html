@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FaceBook Login</title>
+    <style>
+      body {
+        background-color: #f0f2f5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 500px;
+      }
+      .login-form {
+        background-color: white;
+        border-radius: 8px;
+        padding: 30px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        width: 320px;
+      }
+      .login-form h2 {
+        color: rgb(63, 63, 237);
+        font-size: 32px;
+        margin-bottom: 10px;
+        text-transform: lowercase;
+      }
+      .login-form p {
+        font-size: 14px;
+        color: #555;
+        margin-bottom: 20px;
+      }
+      .login-form input {
+        width: 100%;
+        padding: 12px;
+        margin: 8px 0;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+      }
+      .login-form button {
+        width: 100%;
+        padding: 12px;
+        margin-top: 10px;
+        background-color: rgb(63, 63, 237);
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        margin-top: 10px;
+      }
+      .login-form button:hover {
+        background-color: rgb(44, 44, 211);
+      }
+      .login-form a {
+        display: block;
+        margin-top: 10px;
+        color: rgb(63, 63, 237);
+        text-decoration: none;
+        font-size: 14px;
+      }
+
+      .login-form a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <form class="login-form">
+      <h2 style="color: rgb(63, 63, 237)">facebook</h2>
+      <p>Facebook helps you connect and share with the people in your life</p>
+      <input type="text" placeholder="Email address or phone number" /> <br />
+      <input type="password" placeholder="Password" /><br />
+      <button type="submit">Login</button><br />
+      <a href="">Forgotten account?</a>
+      <a href="">Sign up for Facebook</a>
+    </form>
+  </body>
+</html>

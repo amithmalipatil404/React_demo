@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    /* border: 3px solid; */
+    /* color: green; */
+    padding: 10px 20px 30px;
+    border-block: 1px solid;
+    border-inline: 2px dotted red;
+}
+.parent{
+    /* background-color: aquamarine; */
+    color: blue;
+    font-size: 20px;
+    padding: 20px;
+}
+.parent>p{
+    margin: 10px;
+    background-color: yellow;
+}
+#br{
+    background-color: aquamarine;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    align-content: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+h2{
+    margin: 50px;
+}
+#rectangle{
+background-color: pink;
+width: 400px;
+height: 200px;
+text-align: center;
+align-content: center;
+}
+#rhombus{
+   width: 150px;
+    height: 150px;
+    background-color: aqua;
+    transform: rotate(45deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#parallelogram {
+    width: 200px;
+    height: 100px;
+    background-color: orange;
+    transform: skew(20deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#shape {
+    width: 200px;
+    height: 120px;
+    background: lightblue;
+    border-top-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    text-align: center;
+    align-content: center;
+}

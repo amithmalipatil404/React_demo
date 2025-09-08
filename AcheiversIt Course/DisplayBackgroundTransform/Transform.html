@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform</title>
+    <style>
+        div{
+            border: 1px solid;
+        }
+        .translate{
+            background-color: aqua;
+            transform: translatex(-10px);
+            width: 100px;
+        }
+        .scale:hover{
+            transform: scale(0.8);
+            background-color: green;
+            width: 100px;
+        }
+        .rotate:hover{
+            background-color: blue;
+            transform: rotate(-10deg);
+            width: 100px;
+        }
+        .skew:hover{
+            background-color: rgb(168, 192, 13);
+            transform: skew(10deg,20deg);
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <p class="translate">Translate</p>
+        <p class="scale">Scale</p>
+        <p class="rotate">Rotate</p>
+        <p class="skew">Skew</p>
+    </div>
+</body>
+</html>

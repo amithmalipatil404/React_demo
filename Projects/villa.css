@@ -1,0 +1,510 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.5;
+  color: #222;
+}
+
+/* Flex utility */
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ---------- TOP NAV ---------- */
+.nav-one {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 8px 50px;
+  font-size: 14px;
+  color: #666;
+}
+
+.nav-one .left {
+  gap: 25px;
+}
+
+.nav-one .left div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-one .left i {
+  color: #ff4b2b;
+}
+
+.nav-one .right {
+  gap: 15px;
+}
+
+.nav-one .right a {
+  color: #aaa;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-one .right a:hover {
+  color: #ff4b2b;
+}
+
+/* ---------- MAIN NAV ---------- */
+.nav-second {
+  background: #fff;
+  padding: 18px 50px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.nav-second .logo h1 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav-second ul {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+.nav-second ul li {
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  color: #111;
+  transition: color 0.3s ease;
+}
+
+.nav-second ul li:hover,
+.nav-second ul li.active {
+  color: #ff4b2b; /* Highlight active and hover */
+}
+
+/* Schedule button */
+.schedule-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(to right, #ff4b2b 50%, #000 50%);
+  background-size: 200% 100%;
+  background-position: left;
+  padding: 10px 20px;
+  border-radius: 30px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-position 0.4s ease;
+}
+
+.schedule-btn i {
+  font-size: 16px;
+}
+
+.schedule-btn:hover {
+  background-position: right;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.2); /* dark overlay */
+}
+
+.hero-content {
+  position: absolute;
+  top: 40%;
+  left: 10%;
+  transform: translateY(-50%);
+  color: white;
+}
+
+.hero-content .location {
+  background: white;
+  color: black;
+  padding: 5px 12px;
+  font-size: 14px;
+  border-radius: 3px;
+  display: inline-block;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.hero-content .location span {
+  color: #ff3b2e; /* red for "Canada" */
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  line-height: 1.3;
+  font-weight: 800;
+  color: white;
+  text-transform: uppercase;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-content {
+    top: 50%;
+    left: 5%;
+  }
+}
+
+/* Container */
+.features {
+  padding: 80px 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+}
+
+.features .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* Left Section */
+.features-left {
+  position: relative;
+}
+
+.features-left img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.icon-badge {
+  position: absolute;
+  bottom: -20px;
+  left: -20px;
+  background: #ff3b2e;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Middle Section */
+.features-middle .tag {
+  color: #ff3b2e;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.features-middle h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.faq-box {
+  background: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.faq-title {
+  color: #ff3b2e;
+  margin-bottom: 10px;
+}
+
+.faq-box p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+.faq-box a {
+  color: #1e90ff;
+  text-decoration: none;
+}
+
+/* Right Section */
+.features-right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card i {
+  font-size: 28px;
+  color: #ff3b2e;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.card p {
+  margin: 0;
+  font-size: 14px;
+  color: #777;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .features .container {
+    grid-template-columns: 1fr;
+  }
+
+  .features-middle {
+    margin-top: 30px;
+  }
+
+  .features-right {
+    margin-top: 30px;
+  }
+}
+
+/* Video Section */
+.video-section {
+  position: relative;
+  text-align: center;
+  padding: 80px 10% 100px;
+  background: url('https://images.unsplash.com/photo-1505691938895-1758d7feb511?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+  color: white;
+}
+
+.video-overlay {
+  margin-bottom: 50px;
+}
+
+.video-overlay .tag {
+  color: #ff3b2e;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.video-overlay h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Video Box */
+.video-box {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto 60px;
+}
+
+.video-box img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(135deg, #ff3b2e, #ff6633);
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.play-btn:hover {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+/* Stats Section */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: #fff5f3;
+  color: #222;
+  padding: 20px 40px;
+  border-radius: 12px;
+  position: relative;
+  min-width: 180px;
+}
+
+.stat-card h3 {
+  font-size: 32px;
+  color: #ff3b2e;
+  margin-bottom: 10px;
+}
+
+.stat-card::after {
+  content: "";
+  position: absolute;
+  top: 20px;
+  right: -12px;
+  width: 16px;
+  height: 16px;
+  background: #ff3b2e;
+  border-radius: 50%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .video-overlay h2 {
+    font-size: 26px;
+  }
+
+  .stat-card {
+    margin-bottom: 20px;
+  }
+}
+
+.deal-section {
+  padding: 50px;
+}
+
+.deal-content {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* Left Section */
+.tag {
+  color: #e74c3c;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.deal-left h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.property-details {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+.property-details p {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.property-details p:last-child {
+  border-bottom: none;
+}
+
+/* Image Section */
+.deal-image img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Right Section */
+.btn-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.btn-group button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #333;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-group button.active {
+  background: #f35429;
+}
+
+.extra-info h3 {
+  margin-bottom: 10px;
+}
+
+.extra-info p {
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Visit Button */
+.visit-btn {
+  background: linear-gradient(90deg, #f35429, #333);
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.visit-btn:hover {
+  opacity: 0.9;
+}
+

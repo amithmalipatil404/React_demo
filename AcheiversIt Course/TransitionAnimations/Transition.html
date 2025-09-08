@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition</title>
+    <style>
+        p{
+            background-color: darkgoldenrod;
+            width: 200px;
+            height: 200px;
+            align-content: center;
+            text-align: center;
+            transition-property: width,height;
+            transition-duration: 2s,2s;
+            transition-timing-function: ease-in-out;
+            transition-delay: 1s;
+        }
+        p:hover{
+            width: 800px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Transition</h1>
+    <div><p>Box</p></div>
+</body>
+</html>

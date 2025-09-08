@@ -1,0 +1,12 @@
+.even{
+    color: yellow;
+    background-color: black;
+}
+#special{
+    color: red;
+    border: 3px solid green;
+}
+.group,h3{
+    border: 2px solid red;
+    font-size: 20px;
+}
